@@ -13,7 +13,7 @@ Feel free to reach out at [alextthao11@gmail.com](mailto:alextthao11@gmail.com) 
 **Tools & Tech**
 - **Languages:** Java, C, Python, HTML/CSS, JavaScript
 - **Frameworks:** Django
-- **Tools:** Git, GitHub
+- **Tools:** Git, GitHub, Docker
   
 ---
 **A Bit About Me**
