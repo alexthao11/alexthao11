@@ -10,13 +10,13 @@ Feel free to reach out at [alextthao11@gmail.com](mailto:alextthao11@gmail.com) 
 
 ---
 
-Tools & Tech
+**Tools & Tech**
 - **Languages:** Java, C, Python, HTML/CSS, JavaScript
 - **Frameworks:** Django
 - **Tools:** Git, GitHub
   
 ---
-A Bit About Me
+**A Bit About Me**
 - 🎣I love fishing
 - 🎬Huge Marvel and Star Wars fan
 - 🥊Hobbies: boxing, weightlifting, building things, and fishing again
